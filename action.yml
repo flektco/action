@@ -3,10 +3,8 @@ description: "Run Flekt AI QA regression tests and report results as a GitHub Ch
 branding:
   icon: "check-circle"
   color: "blue"
+
 inputs:
-  api-key:
-    description: "Flekt API key"
-    required: true
   suite-id:
     description: "Test suite ID to run"
     required: true
@@ -18,11 +16,11 @@ inputs:
     description: "Flekt API URL (override for self-hosted or dev)"
     required: false
     default: "https://api.flekt.co"
+
 outputs:
   run-id:
     description: "The Flekt test run ID"
-  check-run-id:
-    description: "The GitHub Check Run ID"
+
 runs:
   using: "node20"
   main: "dist/index.js"
